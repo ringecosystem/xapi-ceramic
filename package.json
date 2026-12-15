@@ -27,6 +27,8 @@
     "ip-address": "10.5.1",
     "axios": "0.33.0",
     "tar": "8.0.2",
-    "nanoid@^4.0.0": "5.1.11"
+    "nanoid@^4.0.0": "5.1.11",
+    "decode-uri-component": "0.5.1",
+    "query-string": "8.2.0"
   }
 }
