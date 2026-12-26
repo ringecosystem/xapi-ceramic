@@ -27,6 +27,7 @@
     "ip-address": "10.5.1",
     "axios": "0.33.0",
     "tar": "8.0.2",
-    "nanoid@^4.0.0": "5.1.11"
+    "nanoid@^4.0.0": "5.1.11",
+    "http-cache-semantics": "4.3.0"
   }
 }
